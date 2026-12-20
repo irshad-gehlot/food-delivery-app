@@ -26,6 +26,8 @@ TypeScript (strict), Next.js (App Router), Tailwind CSS, shadcn/ui, MongoDB (Atl
 ## Workflow
 Deliverables are created strictly in order: PRD → User Stories → Architecture. Each step starts only after the user approves the previous one.
 
-## Branch rule prompt that would add to CLAUDE.md
-
-I want you to update @CLAUDE.md with the following branching rules. Every new task (started with the new claude chat / context) must end up creating the new feature branch from release/dev.
+## Branching Rules
+- Every new task (started with a new Claude chat / context) must begin by creating a new feature branch from `release/dev`.
+- Before branching, check out `release/dev` and pull the latest changes (`git checkout release/dev && git pull`).
+- Never commit task work directly to `release/dev` or `main`.
+- Name feature branches descriptively, e.g. `feature/<short-task-name>`.
